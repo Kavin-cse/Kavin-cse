@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="108" viewBox="0 0 1000 108">
+<title>Research</title>
+<style>
+@keyframes nod{50%{transform:translateY(5px) rotate(-5deg)}}.nod{animation:nod 3s ease-in-out infinite}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.06)}}.blink{animation:blink 4s infinite}
+@keyframes float{50%{transform:translate(8px,-12px) rotate(8deg)}}.float{animation:float 2.6s ease-in-out infinite}
+@keyframes tap{50%{transform:translateY(-12px)}}.tap{animation:tap .6s infinite}
+@keyframes travel{to{stroke-dashoffset:-90}}.wire{animation:travel 3s linear infinite}
+@keyframes spin{50%{transform:scaleX(.12)}}.coin{animation:spin 3s ease-in-out infinite}
+@keyframes wave{50%{transform:scaleY(.23)}}.wave{animation:wave 1s ease-in-out infinite}
+@keyframes pan{50%{transform:scale(1.045) translate(-5px,2px)}}.cam{animation:pan 9s ease-in-out infinite;transform-origin:760px 150px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#ffce74" opacity=".23"/></pattern></defs>
+<rect width="1000" height="108" rx="16" fill="#191814"/>
+<path fill="url(#dots)" d="M680 0H1000V108H570Z"/>
+<g font-family="Arial,sans-serif" font-weight="900" fill="#fff1cd">
+<text x="28" y="66" fill="#ffb32c" font-family="monospace" font-size="28">04</text>
+<text x="96" y="67" font-size="39" letter-spacing="-1">Research</text>
+<path class="wire" stroke="#a4ebbd" stroke-width="3" stroke-dasharray="16 9 3 17" fill="none" d="M480 54h80l24 -22h70l25 22h67"/>
+<g transform="translate(801 55) scale(.67)"><g class="float" stroke="#171611" stroke-width="4"><path d="M0-22V-39" stroke="#fff0c8"/><circle cy="-40" r="6" fill="#ffb525"/><path fill="#ffb525" d="M-28-4L-52 6L-48 18L-26 15M28-4L52 6L48 18L26 15"/><rect x="-36" y="-26" width="72" height="56" rx="19" fill="#fff0c8"/><rect x="-27" y="-15" width="54" height="33" rx="13" fill="#22231c"/><g class="blink" fill="#a4ebbd" stroke="none"><rect x="-14" y="-7" width="7" height="16" rx="4"/><rect x="7" y="-7" width="7" height="16" rx="4"/></g><path d="M-10 34L0 51L10 34" fill="#ffb32c" stroke="none"/></g></g>
+<g transform="translate(925 54)"><g class="coin"><circle r="31" fill="#cd6519"/><circle cy="-4" r="29" fill="#ffbc38" stroke="#ffe1a1" stroke-width="4"/><text text-anchor="middle" y="4" font-family="monospace" font-size="23" fill="#32220c">#</text></g></g>
+
+</g></svg>
