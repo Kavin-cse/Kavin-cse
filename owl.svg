@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126">
+<title>Research</title>
+<style>@keyframes orbit{to{transform:rotate(360deg)}}.atom{animation:orbit 9s linear infinite}@keyframes study{50%{transform:translate(-19px,4px)}}.lens{animation:study 3s ease-in-out infinite}@keyframes eyes{50%{transform:translateX(-8px)}}.eyes{animation:eyes 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="p" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#ffe198" opacity=".21"/></pattern></defs>
+<rect width="100%" height="100%" rx="15" fill="#191814"/>
+<path fill="url(#p)" d="M550 0H1000V115H450Z"/>
+<g font-family="Arial,sans-serif" font-weight="bold"><text x="29" y="74" fill="#ffb32c" font-family="monospace" font-size="28">04</text><text x="96" y="75" fill="#fff1cd" font-size="39">Research</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round"><g transform="translate(641 61)"><circle r="10" fill="#ffbb42"/><g class="atom"><g transform="rotate(0)"><ellipse rx="54" ry="20" stroke="#9ce7c4" fill="none" stroke-width="2"/><circle cx="54" r="5" fill="#fff1cd"/></g><g transform="rotate(60)"><ellipse rx="54" ry="20" stroke="#9ce7c4" fill="none" stroke-width="2"/><circle cx="54" r="5" fill="#fff1cd"/></g><g transform="rotate(120)"><ellipse rx="54" ry="20" stroke="#9ce7c4" fill="none" stroke-width="2"/><circle cx="54" r="5" fill="#fff1cd"/></g></g></g>
+<g stroke="#191814" stroke-width="3"><path fill="#cf8963" d="M790 109Q775 87 788 60L780 11L821 27H858L898 11L891 59Q909 96 878 115Z"/><path fill="#fff1cd" d="M800 107Q795 72 840 58Q882 72 881 109Z"/>
+<g fill="#fff4d5" stroke="#ae633d" stroke-width="5"><circle cx="815" cy="54" r="25"/><circle cx="865" cy="54" r="25"/></g><g class="eyes"><circle cx="815" cy="54" r="11"/><circle cx="865" cy="54" r="11"/><path stroke="white" stroke-width="6" d="M819 50h1m49 0h1"/></g><path fill="#ffba2c" d="M831 70l9 14 10-14Z"/>
+<path fill="#a4ebbd" d="M759 85Q794 72 840 96Q884 72 924 85V112Q883 100 840 121Q799 102 759 112Z"/><path fill="#fff1cd" d="M840 96Q794 72 765 80V104Q803 98 840 115Q879 98 917 104V80Q875 74 840 96Z"/>
+<g class="lens"><path stroke="#fcba45" stroke-width="10" d="M782 76L747 104"/><circle cx="802" cy="58" r="30" fill="#70f8cc" fill-opacity=".23" stroke="#ffbb37" stroke-width="6"/><path d="M785 50l9-9" stroke="white" stroke-width="4"/></g></g></g></svg>
