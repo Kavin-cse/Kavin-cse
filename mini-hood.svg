@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="133" viewBox="730 -2 192 133">
+<style>@keyframes look{50%{transform:translateX(9px) rotate(4deg)}}.head{animation:look 4s ease-in-out infinite;transform-origin:834px 77px}@keyframes load{to{stroke-dashoffset:-80}}.flow{animation:load 2s linear infinite}@keyframes read{50%{transform:translateY(-18px)}}.code{animation:read 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g stroke-linecap="round" stroke-linejoin="round"><path stroke="#ffb32c" stroke-width="3" fill="#4a365e" d="M740 125Q751 74 823 67Q900 67 914 125"/>
+<g class="head"><path fill="#9064cd" stroke="#f7d2ff" stroke-width="3" d="M780 77Q756 60 799 20Q835-8 865 28L884 67Q882 89 835 101Z"/><path fill="#17141f" d="M789 68Q823 6 866 62L849 85H807Z"/><path stroke="#a4ebbd" stroke-width="5" d="M806 57l14 4m15 0l15-5"/><path stroke="#926fc1" stroke-width="3" d="M818 72h20m-14 6h8"/></g>
+<path stroke="#ffda87" stroke-width="3" fill="#343329" d="M763 81H883L874 122H773Z"/><path stroke="#ffd070" stroke-width="4" fill="none" d="M811 94l9 7-9 7m15 0h11"/></g></svg>
