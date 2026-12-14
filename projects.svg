@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="108" viewBox="0 0 1000 108">
+<title>Selected projects</title>
+<style>
+@keyframes nod{50%{transform:translateY(5px) rotate(-5deg)}}.nod{animation:nod 3s ease-in-out infinite}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.06)}}.blink{animation:blink 4s infinite}
+@keyframes float{50%{transform:translate(8px,-12px) rotate(8deg)}}.float{animation:float 2.6s ease-in-out infinite}
+@keyframes tap{50%{transform:translateY(-12px)}}.tap{animation:tap .6s infinite}
+@keyframes travel{to{stroke-dashoffset:-90}}.wire{animation:travel 3s linear infinite}
+@keyframes spin{50%{transform:scaleX(.12)}}.coin{animation:spin 3s ease-in-out infinite}
+@keyframes wave{50%{transform:scaleY(.23)}}.wave{animation:wave 1s ease-in-out infinite}
+@keyframes pan{50%{transform:scale(1.045) translate(-5px,2px)}}.cam{animation:pan 9s ease-in-out infinite;transform-origin:760px 150px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#ffce74" opacity=".23"/></pattern></defs>
+<rect width="1000" height="108" rx="16" fill="#191814"/>
+<path fill="url(#dots)" d="M680 0H1000V108H570Z"/>
+<g font-family="Arial,sans-serif" font-weight="900" fill="#fff1cd">
+<text x="28" y="66" fill="#ffb32c" font-family="monospace" font-size="28">03</text>
+<text x="96" y="67" font-size="39" letter-spacing="-1">Selected projects</text>
+<path class="wire" stroke="#a4ebbd" stroke-width="3" stroke-dasharray="16 9 3 17" fill="none" d="M480 54h80l24 -22h70l25 22h67"/>
+<g transform="translate(801 55) scale(.67)"><g stroke="#14130f" stroke-width="5" stroke-linejoin="round">
+<path fill="#e68319" d="M-60 91Q-64 17 0 15Q68 20 59 91Z"/>
+<g class="nod"><path fill="none" stroke="#10100f" stroke-width="16" d="M-69 4C-80-106 80-106 69 4"/>
+<path fill="none" stroke="#ffedbe" stroke-width="5" d="M-69 4C-80-106 80-106 69 4"/>
+<path fill="#ffad25" d="M-62-18L-58-71L-22-45Q0-51 22-45L58-71L62-18C88 69-88 69-62-18Z"/>
+<path fill="#da621b" stroke="none" d="M-51-55L-34-42L-51-32ZM51-55L34-42L51-32ZM-17-44L-10-27L-5-45M4-45L10-27L17-44"/>
+<rect x="-57" y="-22" width="114" height="44" rx="21" fill="#22221c"/>
+<g class="blink" stroke="#b4ffbf" stroke-width="6" fill="none" stroke-linecap="round"><path d="M-33-7L-24 0L-33 7M15 6H33"/></g>
+<path d="M-11 28Q-6 36 0 28Q6 36 11 28" fill="none" stroke-width="3"/>
+<g transform="scale(-1 1)"><rect x="58" y="-20" width="21" height="47" rx="9" fill="#ffefcb"/><path d="M67-9V15M45 20L62 25M43 26L59 34" stroke-width="3"/></g><g transform="scale(1 1)"><rect x="58" y="-20" width="21" height="47" rx="9" fill="#ffefcb"/><path d="M67-9V15M45 20L62 25M43 26L59 34" stroke-width="3"/></g></g>
+<g class="tap"><ellipse cx="-53" cy="69" rx="19" ry="15" fill="#ffd994"/></g><ellipse cx="54" cy="71" rx="19" ry="15" fill="#ffd994"/>
+<path d="M-72 42H72L60 95H-60Z" fill="#3b3a32"/><path d="M-77 95H77" stroke="#fff0c2" stroke-width="7" stroke-linecap="round"/><path d="M-10 62L0 69L-10 76M4 76H15" fill="none" stroke="#ffbd3c"/></g></g>
+<g transform="translate(925 54)"><g transform="scale(.72)"><g class="float" stroke="#171611" stroke-width="4"><path d="M0-22V-39" stroke="#fff0c8"/><circle cy="-40" r="6" fill="#ffb525"/><path fill="#ffb525" d="M-28-4L-52 6L-48 18L-26 15M28-4L52 6L48 18L26 15"/><rect x="-36" y="-26" width="72" height="56" rx="19" fill="#fff0c8"/><rect x="-27" y="-15" width="54" height="33" rx="13" fill="#22231c"/><g class="blink" fill="#a4ebbd" stroke="none"><rect x="-14" y="-7" width="7" height="16" rx="4"/><rect x="7" y="-7" width="7" height="16" rx="4"/></g><path d="M-10 34L0 51L10 34" fill="#ffb32c" stroke="none"/></g></g></g>
+
+</g></svg>
