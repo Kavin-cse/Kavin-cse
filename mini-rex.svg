@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="112" viewBox="682 -2 256 112">
+<style>@keyframes run{50%{transform:translate(24px,-7px) rotate(3deg)}}.run{animation:run 1.6s ease-in-out infinite;transform-origin:810px 60px}@keyframes step{50%{transform:rotate(38deg)}}.leg{animation:step .44s ease-in-out infinite;transform-origin:795px 72px}.back{animation-delay:-.22s}@keyframes ground{to{stroke-dashoffset:140}}.ground{animation:ground .8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g stroke-linecap="round" stroke-linejoin="round"><g class="run" stroke="#181712" stroke-width="3"><path class="leg back" fill="#499875" d="M796 66l32 27h-25l-21-17Z"/><path fill="#ffb52a" d="M720 57l25-7 3 15 17-24 6 15 16-24 7 10 7-23 24 14-50 45Z"/>
+<path fill="#80df9f" d="M690 41Q745 81 786 49L809 24Q817 11 846 16L881 20Q901 21 900 45L856 48L888 56Q880 66 843 60Q829 91 780 87Q724 85 690 41Z"/>
+<path fill="#fff4d1" stroke="none" d="M755 77Q802 85 837 53Q823 96 755 77"/>
+<path fill="#fff4d1" d="M841 25h44v16l-20 3-7-9-5 10-17-1-11-16Z"/><path stroke="#191814" stroke-width="7" d="M842 31h37"/><circle cx="891" cy="35" r="2"/>
+<path class="leg" fill="#80df9f" d="M782 68l-19 26h27l12-19"/><path fill="none" stroke="#80df9f" stroke-width="9" d="M823 61l17 13 17-3"/>
+<g transform="translate(854 70) rotate(32)" fill="#fff1cd"><path d="M-5 24V-13Q-17-23-6-34V-23H5V-34Q17-23 5-13V24Z"/></g></g></g></svg>
