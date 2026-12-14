@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236">
+<title>Kavin M • Application Security</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#18314a"/></pattern>
+<linearGradient id="beam"><stop stop-color="#42ffd0" stop-opacity="0"/><stop offset="1" stop-color="#42ffd0" stop-opacity=".42"/></linearGradient>
+<style>
+.spin{animation:rotate 6s linear infinite}.blink{animation:flash 1.4s steps(2,end) infinite}.pulse{animation:flash 3s ease-in-out infinite alternate}
+@keyframes rotate{to{transform:rotate(360deg)}}@keyframes flash{50%{opacity:.12}}
+@media(prefers-reduced-motion:reduce){.spin,.blink,.pulse{animation:none}}
+</style></defs>
+<rect width="960" height="236" rx="18" fill="#081526"/>
+<rect width="960" height="236" rx="18" fill="url(#grid)"/>
+<g font-family="monospace" fill="#62f5ce">
+<text x="46" y="50" font-size="17" letter-spacing="3">~/KAVIN-CSE  $  whoami</text>
+<text x="42" y="125" font-family="Verdana,sans-serif" font-weight="bold" font-size="74" fill="#f4f9ff">Kavin M</text>
+<path class="blink" stroke="#62f5ce" stroke-width="7" d="M364 124h40"/>
+<text x="46" y="182" font-size="29" letter-spacing="2">APPLICATION SECURITY</text>
+</g>
+<g transform="translate(774 118)">
+<g stroke="#2a6072" fill="none"><circle r="100" stroke-dasharray="2 6"/><circle r="89"/><circle r="63"/><circle r="36"/><path d="M-143 0H143M0-110V110"/></g>
+<g class="spin"><path d="M0 0L-77-44A89 89 0 0 1 0-89Z" fill="url(#beam)"/><path stroke="#55ffd2" stroke-width="2" d="M0 0V-89"/></g>
+<g class="pulse" fill="#7cffe0"><circle cx="48" cy="-38" r="5"/><circle cx="-65" cy="38" r="4"/><circle cx="26" cy="58" r="3"/></g>
+<path d="M0-32L27-22V-3Q27 19 0 34Q-27 19-27-3V-22Z" fill="#09263a" stroke="#63f8d2" stroke-width="3"/>
+<path d="M-12 0l9 9 16-19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</g></svg>
