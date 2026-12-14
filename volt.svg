@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126">
+<title>Selected projects</title>
+<style>@keyframes fly{50%{transform:translate(36px,-10px) rotate(-4deg)}}.fly{transform-origin:808px 62px;animation:fly 2.8s ease-in-out infinite}@keyframes zap{50%{stroke-dashoffset:180;opacity:.3}}.zap{animation:zap 1.4s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="p" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#ffe198" opacity=".21"/></pattern></defs>
+<rect width="100%" height="100%" rx="15" fill="#191814"/>
+<path fill="url(#p)" d="M550 0H1000V115H450Z"/>
+<g font-family="Arial,sans-serif" font-weight="bold"><text x="29" y="74" fill="#ffb32c" font-family="monospace" font-size="28">03</text><text x="96" y="75" fill="#fff1cd" font-size="39">Selected projects</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round"><g stroke="#ffd262" fill="none" stroke-width="4" stroke-dasharray="70 20" class="zap"><path d="M504 48l119-13-24 20 110-18M544 97l82-28-20 26 113-25M910 49l38-24-6 21 42-12M914 84l34-2-9 15 36 1"/></g>
+<g class="fly" stroke="#161611" stroke-width="3"><path fill="#f57244" d="M816 51Q762 7 709 39L646 25L688 62L638 92Q707 78 751 108L822 76Z"/><path fill="#ffbd32" stroke="none" d="M675 75L751 47L809 60L733 60Z"/>
+<path fill="#a4ebbd" d="M793 61L710 84L714 103L816 83L844 66L904 71V52L837 47Z"/><path fill="#ffb434" d="M768 55L835 44L849 81L783 92Z"/><path fill="#27291e" d="M805 54l-14 18h13l-7 15 24-23h-13l9-10Z"/>
+<path fill="#fff0c0" d="M815 62L808 35L833 40Q855 12 878 39L888 62L873 80L836 76Z"/><path fill="#257362" d="M827 43L884 48L880 66L849 67Z"/><path stroke="#fff5d6" stroke-width="5" d="M849 55l12 4m10-1l7-4"/><path fill="#ffab31" d="M887 51Q902 39 917 56L915 73Q898 84 884 71Z"/><path stroke="#9ce7ba" stroke-width="6" d="M810 81l-44 20"/></g></g></svg>
