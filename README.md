@@ -1,14 +1,16 @@
-![Kavin M · Application Security](./studio.svg)
+# Hi, I’m Kavin M <img src="./mini-hood.svg" width="60" align="center" alt="">
 
-![About me](./hood.svg)
+**Application security · Former VAPT intern at L&T Construction**
 
-I’m a computer science student at CHRIST University in Bengaluru, pursuing honours in Cyber Security. During my **VAPT internship at L&T Construction**, I reviewed web applications for authentication and access control issues and documented fixes for developers.
+I study computer science at CHRIST University in Bengaluru, with honours in Cyber Security. At L&T, I reviewed web applications for authentication and access control issues and documented fixes for developers.
 
-> ◆ **Open to application security and product security internships** in Bengaluru, Chennai or remotely.
+**Open to application security and product security internships** in Bengaluru, Chennai or remotely.
 
-![Tools I use — Python, TypeScript, Linux, Postman, Wireshark, FastAPI and Git](./rex.svg)
+## Tools I use <img src="./mini-rex.svg" width="78" align="center" alt="">
 
-![Selected projects](./volt.svg)
+`Python` `TypeScript` `Linux` `Postman` `Wireshark` `FastAPI` `Git`
+
+## Selected projects <img src="./mini-volt.svg" width="92" align="center" alt="">
 
 | Project | What to look for |
 | :--- | :--- |
@@ -16,7 +18,7 @@ I’m a computer science student at CHRIST University in Bengaluru, pursuing hon
 | [Attendance and leave management](https://github.com/Kavin-cse/Enterprise_workforce_Attendance-and-Leave-Management-System#-features) | How employees, managers and admins get different permissions in an Angular and Spring Boot application with JWT authentication. |
 | [AI voice detection](https://github.com/Kavin-cse/AI_Voice_Detection) | A FastAPI service that takes an MP3 sample and classifies the voice as human or AI-generated. |
 
-![Research](./owl.svg)
+## Research <img src="./mini-owl.svg" width="51" align="center" alt="">
 
 **Post-quantum encryption for medical records**
 
