@@ -5,10 +5,10 @@ text{font-family:ui-monospace,Consolas,"Liberation Mono",monospace}
 @keyframes float{50%{transform:translateY(-5px) rotate(.55deg)}}.card{transform-origin:191px 90px;animation:float 5s ease-in-out infinite;animation-delay:-0.0s}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><linearGradient id="panel" x2=".9" y2="1"><stop stop-color="#0b261a"/><stop offset=".8" stop-color="#050b08"/></linearGradient></defs>
-<g class="card"><rect x="10" y="18" width="358" height="159" rx="13" fill="#08643e"/>
-<rect x="4" y="11" width="358" height="159" rx="13" fill="url(#panel)" stroke="#2eaa6b"/>
-<path d="M4 5H36V29H4ZM4 12H36M10 20H15M10 24H20M27 18V24M24 21H30" transform="translate(304 25) scale(.92)" stroke="#58ffa0" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="22" y="40" fill="#68ffa2" font-size="12" font-weight="bold">01  /  PYTHON / FLASK</text>
-<text x="22" y="71" fill="#f3fff9" font-size="19" font-weight="bold" letter-spacing="-.6">DorkStorm</text><text x="22" y="100" fill="#c5dbce" font-size="14.5">Live dashboard for authorised Google</text><text x="22" y="122" fill="#c5dbce" font-size="14.5">dorking. Captures screenshots and</text><text x="22" y="144" fill="#c5dbce" font-size="14.5">exports Excel or CSV reports.</text></g>
+<defs><linearGradient id="panel" x2=".9" y2="1"><stop stop-color="#103c2b"/><stop offset=".8" stop-color="#090d10"/></linearGradient></defs>
+<g class="card"><rect x="10" y="18" width="358" height="159" rx="13" fill="#0a7950"/>
+<rect x="4" y="11" width="358" height="159" rx="13" fill="url(#panel)" stroke="#39b17d"/>
+<path d="M4 5H36V29H4ZM4 12H36M10 20H15M10 24H20M27 18V24M24 21H30" transform="translate(319 23) scale(.78)" stroke="#68ffa2" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="40" fill="#68ffa2" font-size="13" font-weight="bold">PYTHON / FLASK</text>
+<text x="22" y="71" fill="#f3fff9" font-size="19" font-weight="bold" letter-spacing="-.6">DorkStorm</text><text x="22" y="100" fill="#dae2e1" font-size="14.5">Live dashboard for authorised Google</text><text x="22" y="122" fill="#dae2e1" font-size="14.5">dorking. Captures screenshots and</text><text x="22" y="144" fill="#dae2e1" font-size="14.5">exports Excel or CSV reports.</text></g>
 </svg>
