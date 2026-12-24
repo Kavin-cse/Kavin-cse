@@ -2,22 +2,27 @@
 
 **Application Security | VAPT | Security tool builder**
 
-## `01` About
+I find bugs in web apps and APIs, build security tools and work with developers to verify fixes.
 
-I’m Kavin M. I find bugs in web apps and APIs, build security tools and work with developers to verify fixes.
+**[Seeking paid application security internships](#contact)** · Bengaluru, Chennai or remote
 
-**Seeking paid application security internships** in Bengaluru, Chennai or remotely.
+[About](#about) · [Experience](#experience) · [Projects](#projects) · [CTFs](#ctf-timeline) · [Skills](#skills) · [Certifications](#certifications) · [Contact](#contact)
 
-I’m pursuing a B.Tech in CSE with honours in Cyber Security at CHRIST (Deemed to be University), Bengaluru, graduating in **2028**. I’m also researching post-quantum encryption for medical records using synthetic data.
+## About
 
-## `02` Experience
+I’m studying Computer Science and Engineering at CHRIST (Deemed to be University), Bengaluru. I’ll graduate in **2028** with a B.Tech in CSE and honours in Cyber Security.
 
-**VAPT Intern · L&T Construction** · Chennai · Apr–Sep 2026
+My research explores post-quantum encryption for medical records using synthetic data.
+
+## Experience
+
+**VAPT Intern · L&T Construction**  
+Chennai · Apr–Sep 2026
 
 - Tested **14+ enterprise web applications and REST APIs**.
 - Wrote proofs of concept and remediation steps, then verified fixes with developers.
 
-## `03` Projects
+## Projects
 
 <p align="center">
 <a href="https://github.com/Kavin-cse/Google-Dorking-RND-v3"><img src="assets/dorkstorm.svg" width="376" alt="DorkStorm — Python and Flask platform for authorised Google dorking with a live dashboard, screenshots and Excel or CSV reports. Open repository."></a>
@@ -26,27 +31,29 @@ I’m pursuing a B.Tech in CSE with honours in Cyber Security at CHRIST (Deemed 
 <a href="https://github.com/Kavin-cse/Transaction_Detection"><img src="assets/expense.svg" width="376" alt="Automated expense tracker — n8n, webhooks, Google Sheets and Telegram. Open repository."></a>
 </p>
 
-## `04` CTF timeline
+## CTF timeline
 
-<img src="assets/ctf.svg" width="600" alt="2026 — h4ckc0n CTF, 18th in the no-AI bracket. InIt CTF, 95th solo. Protocol Zero CTF at IIT Madras, 178 of 633. ISEA ISAP CTF at IIT Madras, participant. 2025 — TryHackMe Advent of Cyber.">
+<img src="assets/ctf.svg" width="640" alt="2026 — Protocol Zero CTF at IIT Madras, team Culprits ranked 178 of 633 with 66 of 69 challenges solved. InIt CTF, 95th solo with 3,300 points. h4ckc0n CTF, 18th in the No-AI bracket and 267th overall with 1,350 points. ISEA ISAP CTF at IIT Madras, participant. 2025 — TryHackMe Advent of Cyber.">
 
-## `05` Skills
+## Skills
 
-**Security** · Web application security, API testing, VAPT, penetration testing, OWASP Top 10, secure code review and false positive analysis.
+<img src="assets/tools.svg" width="570" alt="Tools — Burp Suite, OWASP ZAP, Nmap, Subfinder, Nuclei, Wafw00f, Postman, Wireshark and Git.">
 
-**Focus areas** · Access control, insecure direct object references (IDOR) and authentication.
+**Testing** · Web application security, API testing, VAPT, penetration testing and the OWASP Top 10.
+
+**Review** · Secure code review and false positive analysis, with a focus on authentication, access control and insecure direct object references (IDOR).
 
 **Languages (basic)** · `Python` `Java` `C` `C++` `JavaScript` `SQL`
 
-<img src="assets/tools.svg" width="600" alt="Tools — Burp Suite, OWASP ZAP, Nmap, Subfinder, Nuclei, Wafw00f, Postman, Wireshark and Git.">
-
-## `06` Certifications
+## Certifications
 
 - Certified Phishing Prevention Specialist
 - Cybersecurity Analyst Simulation · Forage
 - Networking and Web Technology · Infosys
 - Amazon Aurora &amp; RDS MySQL · AWS
 
-## `07` Contact
+## Contact
 
 [kavin25032007@gmail.com](mailto:kavin25032007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kavin0-0m/)
+
+[Back to About](#about) · [View projects](#projects) · [CTF results](#ctf-timeline)
