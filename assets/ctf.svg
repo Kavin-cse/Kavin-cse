@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="370" viewBox="0 0 600 370" role="img">
+<title>CTF timeline</title>
+<style>
+text{font-family:ui-monospace,Consolas,"Liberation Mono",monospace}
+@keyframes ping{0%,20%,100%{opacity:.08}10%{opacity:1}}.ping{animation:ping 5s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="370" rx="15" fill="#050c08"/><path d="M32 38V319" stroke="#30794e" stroke-width="2"/><text x="55" y="42" font-size="18" fill="#75ffaa" font-weight="bold">2026</text><circle cx="32" cy="79" r="6" fill="#5dff9b"/><circle class="ping" cx="32" cy="79" r="10" stroke="#55ff99" fill="none" style="animation-delay:0s"/>
+<text x="55" y="85" font-size="21" font-weight="bold" fill="#ecfff3">h4ckc0n CTF</text>
+<text x="55" y="106" font-size="16" fill="#a4bfab">No-AI bracket</text>
+<text x="570" y="85" text-anchor="end" font-size="20" font-weight="bold" fill="#70ffad">18th</text><circle cx="32" cy="139" r="6" fill="#5dff9b"/><circle class="ping" cx="32" cy="139" r="10" stroke="#55ff99" fill="none" style="animation-delay:1s"/>
+<text x="55" y="145" font-size="21" font-weight="bold" fill="#ecfff3">InIt CTF</text>
+<text x="55" y="166" font-size="16" fill="#a4bfab">Solo</text>
+<text x="570" y="145" text-anchor="end" font-size="20" font-weight="bold" fill="#70ffad">95th</text><circle cx="32" cy="199" r="6" fill="#5dff9b"/><circle class="ping" cx="32" cy="199" r="10" stroke="#55ff99" fill="none" style="animation-delay:2s"/>
+<text x="55" y="205" font-size="21" font-weight="bold" fill="#ecfff3">Protocol Zero CTF</text>
+<text x="55" y="226" font-size="16" fill="#a4bfab">IIT Madras</text>
+<text x="570" y="205" text-anchor="end" font-size="20" font-weight="bold" fill="#70ffad">178 / 633</text><circle cx="32" cy="259" r="6" fill="#5dff9b"/><circle class="ping" cx="32" cy="259" r="10" stroke="#55ff99" fill="none" style="animation-delay:3s"/>
+<text x="55" y="265" font-size="21" font-weight="bold" fill="#ecfff3">ISEA ISAP CTF</text>
+<text x="55" y="286" font-size="16" fill="#a4bfab">IIT Madras</text>
+<text x="570" y="265" text-anchor="end" font-size="20" font-weight="bold" fill="#70ffad">Participant</text><circle cx="32" cy="319" r="6" fill="#5dff9b"/><circle class="ping" cx="32" cy="319" r="10" stroke="#55ff99" fill="none" style="animation-delay:4s"/>
+<text x="55" y="325" font-size="21" font-weight="bold" fill="#ecfff3">2025 · Advent of Cyber</text>
+<text x="55" y="346" font-size="16" fill="#a4bfab">TryHackMe</text>
+<text x="570" y="325" text-anchor="end" font-size="20" font-weight="bold" fill="#70ffad"></text>
+</svg>
