@@ -1,4 +1,4 @@
-![Kavin M — a terminal types whoami and a rotating globe shows a red node turning green](assets/hero.svg)
+![Kavin M — a terminal types whoami and a rotating globe shows a red node turning green](assets/hero.svg?v=9b485025b8)
 
 **Application Security | VAPT | Security tool builder**
 
@@ -25,19 +25,19 @@ Chennai · Apr–Sep 2026
 ## Projects
 
 <p align="center">
-<a href="https://github.com/Kavin-cse/Google-Dorking-RND-v3"><img src="assets/dorkstorm.svg" width="376" alt="DorkStorm — Python and Flask platform for authorised Google dorking with a live dashboard, screenshots and Excel or CSV reports. Open repository."></a>
-<a href="https://github.com/Kavin-cse/CodeAlpha_SecureCodingReview"><img src="assets/review.svg" width="376" alt="Secure coding review — a SQL injection case study and its parameterized query fix. Open repository."></a>
-<img src="assets/wifi.svg" width="376" alt="WiFi Security Auditor — Arduino, PowerShell and Flask HID lab demo for devices I own or have permission to test.">
-<a href="https://github.com/Kavin-cse/Transaction_Detection"><img src="assets/expense.svg" width="376" alt="Automated expense tracker — n8n, webhooks, Google Sheets and Telegram. Open repository."></a>
+<a href="https://github.com/Kavin-cse/Google-Dorking-RND-v3"><img src="assets/dorkstorm.svg?v=d814e437ce" width="376" alt="DorkStorm — Python and Flask platform for authorised Google dorking with a live dashboard, screenshots and Excel or CSV reports. Open repository."></a>
+<a href="https://github.com/Kavin-cse/CodeAlpha_SecureCodingReview"><img src="assets/review.svg?v=d2eb7bde2a" width="376" alt="Secure coding review — a SQL injection case study and its parameterized query fix. Open repository."></a>
+<img src="assets/wifi.svg?v=83939512fc" width="376" alt="WiFi Security Auditor — Arduino, PowerShell and Flask HID lab demo for devices I own or have permission to test.">
+<a href="https://github.com/Kavin-cse/Transaction_Detection"><img src="assets/expense.svg?v=c1cf477aef" width="376" alt="Automated expense tracker — n8n, webhooks, Google Sheets and Telegram. Open repository."></a>
 </p>
 
 ## CTF timeline
 
-<img src="assets/ctf.svg" width="640" alt="2026 — Protocol Zero CTF at IIT Madras, team Culprits ranked 178 of 633 with 66 of 69 challenges solved. InIt CTF, 95th solo with 3,300 points. h4ckc0n CTF, 18th in the No-AI bracket and 267th overall with 1,350 points. ISEA ISAP CTF at IIT Madras, participant. 2025 — TryHackMe Advent of Cyber.">
+<img src="assets/ctf.svg?v=a9d4260e6e" width="640" alt="2026 — Protocol Zero CTF at IIT Madras, team Culprits ranked 178 of 633 with 66 of 69 challenges solved. InIt CTF, 95th solo with 3,300 points. h4ckc0n CTF, 18th in the No-AI bracket and 267th overall with 1,350 points. ISEA ISAP CTF at IIT Madras, participant. 2025 — TryHackMe Advent of Cyber.">
 
 ## Skills
 
-<img src="assets/tools.svg" width="570" alt="Tools — Burp Suite, OWASP ZAP, Nmap, Subfinder, Nuclei, Wafw00f, Postman, Wireshark and Git.">
+<img src="assets/tools.svg?v=e35f874ed8" width="570" alt="Tools — Burp Suite, OWASP ZAP, Nmap, Subfinder, Nuclei, Wafw00f, Postman, Wireshark and Git.">
 
 **Testing** · Web application security, API testing, VAPT, penetration testing and the OWASP Top 10.
 
