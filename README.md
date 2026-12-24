@@ -2,7 +2,7 @@
 
 **Application security · Former VAPT intern at L&T Construction**
 
-I study computer science at CHRIST University in Bengaluru, with honours in Cyber Security. At L&T, I reviewed web applications for authentication and access control issues and documented fixes for developers.
+I studying computer science at CHRIST University in Bengaluru, with honours in Cyber Security. At L&T, I reviewed web applications for authentication and access control issues and documented fixes for developers.
 
 **Open to application security and product security internships** in Bengaluru, Chennai or remotely.
 
